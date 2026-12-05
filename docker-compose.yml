@@ -23,7 +23,10 @@ services:
     restart: unless-stopped
 
   redis:
-    image: redis:8.12.1-alpine
+    # Redis 8.12.1 with Alpine's BusyBox fix; see Dockerfile.redis.
+    build:
+      context: .
+      dockerfile: Dockerfile.redis
     command: ["redis-server", "--appendonly", "yes", "--port", "6380"]
     ports:
       - "6380:6380"
