@@ -23,7 +23,7 @@ services:
     restart: unless-stopped
 
   redis:
-    # Redis 8.12.1 with Alpine's BusyBox fix; see Dockerfile.redis.
+    # Redis 8.12.2 with Alpine's BusyBox fix; see Dockerfile.redis.
     build:
       context: .
       dockerfile: Dockerfile.redis
