@@ -1,4 +1,4 @@
 # Redis 8.12.2 on Alpine 3.23, unchanged apart from Alpine's security fixes.
-# The official 8.12.2 image still ships BusyBox 1.37.0-r30 (CVE-2026-140044 fixed in -r31, CVE-2026-38754 fixed in Alpine 3.23's -r32).
+# The official 8.12.2 image still ships BusyBox 1.37.0-r30 (CVE-2026-140044 fixed in -r31, CVE-2026-38754 fixed in -r32, CVE-2026-124747 fixed in Alpine 3.23's -r34).
 FROM redis:8.12.2-alpine@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2
-RUN apk add --no-cache --upgrade 'busybox>=1.37.0-r32' 'busybox-binsh>=1.37.0-r32' 'ssl_client>=1.37.0-r32' 'libssl3>=3.5.10-r0' 'libcrypto3>=3.5.10-r0'
+RUN apk add --no-cache --upgrade 'busybox>=1.37.0-r34' 'busybox-binsh>=1.37.0-r34' 'ssl_client>=1.37.0-r34' 'libssl3>=3.5.10-r0' 'libcrypto3>=3.5.10-r0'
