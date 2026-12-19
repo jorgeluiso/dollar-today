@@ -1,4 +1,4 @@
-FROM oven/bun:1.4.5-alpine
+FROM oven/bun:1.5.0-alpine
 
 # Take Alpine's security fixes before the upstream Bun image is rebuilt.
 # Pin minimum BusyBox/OpenSSL revisions (CVE-2026-124747 fixed in Alpine 3.24's -r35)
